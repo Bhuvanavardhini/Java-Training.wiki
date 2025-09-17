@@ -1,5 +1,5 @@
 Abstraction:
-shows only essential parts. hides implementation details
+<br>shows only essential parts. hides implementation details
 use: function definition so complex functionality.
 eg: 
 Phone - make call, take pic, play games
